@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GrindCheck — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --card: #111;
+    --text: #e8e8e8;
+    --muted: #9aa19a;
+    --accent: #00ff87;
+    --border: #1f1f1f;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+    line-height: 1.55;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 32px; font-weight: 900;
+    margin: 0 0 8px;
+    letter-spacing: -0.5px;
+  }
+  .updated { color: var(--muted); font-size: 13px; margin-bottom: 32px; }
+  h2 {
+    color: var(--accent); font-size: 12px; font-weight: 900;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    margin: 32px 0 12px;
+  }
+  p, li { color: var(--text); font-size: 15px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+  }
+  footer { color: var(--muted); font-size: 12px; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>GrindCheck — Privacy Policy</h1>
+  <div class="updated">Last updated: May 2026</div>
+
+  <p>We built GrindCheck to track your workouts. Here's exactly what data we collect, why, and how to delete it.</p>
+
+  <div class="card">
+    <h2>What we collect</h2>
+    <ul>
+      <li><strong>Account info</strong> — email, username, password (hashed, never stored in plaintext).</li>
+      <li><strong>Workout data</strong> — every set you complete: exercise, reps, score, calories, duration, timestamp. Used to power your history, leaderboard, and plan progression.</li>
+      <li><strong>Skill level + plan progress</strong> — stored to render Today's Plan and advance days.</li>
+      <li><strong>Crash reports</strong> — anonymous-ish telemetry (no PII beyond user ID) when the app crashes, used to fix bugs.</li>
+      <li><strong>Optional notifications token</strong> — only if you enable daily reminders.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>What we don't collect</h2>
+    <ul>
+      <li><strong>No video. No images.</strong> The camera feed is processed entirely on your device by Google's MLKit Pose model. Pixels never leave your phone.</li>
+      <li>No location, no contacts, no microphone.</li>
+      <li>No third-party advertising or analytics SDKs.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Who sees it</h2>
+    <ul>
+      <li>Just you, via the Supabase backend GrindCheck uses for storage.</li>
+      <li>Other users see only your public username + aggregated stats (reps, calories, streak) on the leaderboard. They never see your individual sessions.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Your rights</h2>
+    <ul>
+      <li><strong>See your data</strong>: go to History and Profile screens — that's everything we have.</li>
+      <li><strong>Delete it</strong>: Settings → Delete account. Permanent. Cascades to all your sessions, profile, and crash logs.</li>
+      <li><strong>Email us</strong>: <a href="mailto:vishalsmg97@gmail.com">vishalsmg97@gmail.com</a>.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>For questions about this policy: <a href="mailto:vishalsmg97@gmail.com">vishalsmg97@gmail.com</a></p>
+  </div>
+
+  <footer>© 2026 GrindCheck.</footer>
+</main>
+</body>
+</html>
